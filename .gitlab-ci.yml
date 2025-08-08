@@ -1,0 +1,3 @@
+include:
+  - project: 'lecom/devops/template'
+    file: '.gitlab-ci.yml'
